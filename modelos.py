@@ -21,3 +21,6 @@ fazer_triagem()
 atualizar_cadastro()
 
 """
+
+class paciente:
+  ""  
